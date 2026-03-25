@@ -2,7 +2,7 @@
 
 function conexion(){
 
-    $host = "ycBLM1RZ9evht9LfNoa1fTDCYEV7ONwZ@dpg-d71v6vffte5s73a9om40-a.oregon-postgres.render.com";
+    $host = "host=ycBLM1RZ9evht9LfNoa1fTDCYEV7ONwZ@dpg-d71v6vffte5s73a9om40-a.oregon-postgres.render.com";
     $port = "port=5432";
     $dbname = "dbname=testcloud_qypy";
     $user = "user=testcloud_qypy_user";
