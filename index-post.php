@@ -8,8 +8,10 @@ $ape = $_POST["ape"];
 $dir = $_POST["dir"];
 $cel = $_POST["cel"];
 
-$sql = "insert into persona values(default,'$doc','$nom','$ape','$dir','$cel')";
+$sql = "INSERT INTO persona(documento,nombre,apellido,direccion,celular)
+        VALUES('$doc','$nom','$ape','$dir','$cel')";
+
 pg_query($con, $sql);
 
-header("location:index.php");
+header("Location:index.php");
 ?>
